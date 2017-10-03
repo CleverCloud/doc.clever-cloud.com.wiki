@@ -5,7 +5,7 @@ We already have a couple of guide written. If one framework is missing please ad
 - [x] Ratpack
 - [x] Django
 - [x] Express
-- [x] Rails
+- [ ] Rails
 - [ ] Dropwizard
 - [ ] Laravel
 - [ ] Symphony2
