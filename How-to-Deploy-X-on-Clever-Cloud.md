@@ -1,0 +1,45 @@
+# How to deploy X on Clever Cloud
+
+We already have a couple of guide written. If one framework is missing please add it here. If you want to write one of them please create an issue in this repository :) 
+
+- [x] Ratpack
+- [x] Django
+- [x] Express
+- [x] Rails
+- [ ] Dropwizard
+- [ ] Laravel
+- [ ] Symphony2
+- [ ] Yii
+- [ ] Akeneo
+- [ ] Spring
+- [ ] Flask
+- [ ] Bottle
+- [ ] Web2py
+- [ ] Pyramid
+- [ ] Sinatra
+- [ ] Padrino
+- [ ] Hanami
+- [ ] Nyny
+- [ ] Hobbit
+- [ ] Scorched
+- [ ] Lift
+- [ ] Scalatra
+- [ ] Play
+- [ ] Gyokuro
+- [ ] Vertx
+- [ ] Grails
+- [ ] Gaelyk
+- [ ] Koajs
+- [ ] Hapi
+- [ ] Flatiron
+- [ ] Nodal
+- [ ] Derbyjs
+- [ ] Meteor
+- [ ] Mean
+- [ ] Revel
+- [ ] Abc
+- [ ] Cakephp
+- [ ] Kemal
+- [ ] Ninja
+- [ ] Pakyo
+- [ ] Frappe
