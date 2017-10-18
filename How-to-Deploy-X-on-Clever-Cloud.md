@@ -7,7 +7,7 @@ We already have a couple of guide written. If one framework is missing please ad
 - [x] Express
 - [x] Rails
 - [ ] Dropwizard (WIP Laurent)
-- [ ] Laravel (WIP Laurent)
+- [x] Laravel
 - [ ] Symphony2
 - [ ] Yii
 - [ ] Akeneo
