@@ -16,7 +16,7 @@ We already have a couple of guide written. If one framework is missing please ad
 - [ ] Bottle
 - [ ] Web2py
 - [ ] Pyramid
-- [ ] Sinatra
+- [x] Sinatra
 - [ ] Padrino
 - [ ] Hanami
 - [ ] Nyny
