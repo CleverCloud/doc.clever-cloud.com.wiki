@@ -6,8 +6,12 @@ We already have a couple of guide written. If one framework is missing please ad
 - [x] Django
 - [x] Express
 - [x] Rails
-- [ ] Dropwizard (WIP Laurent)
 - [x] Laravel
+- [X] Vertx Golo
+- [x] Sinatra
+- [x] Jhipster
+- [X] Meteor
+- [ ] Dropwizard (WIP Laurent)
 - [ ] Symphony2
 - [ ] Yii
 - [ ] Akeneo
@@ -16,7 +20,6 @@ We already have a couple of guide written. If one framework is missing please ad
 - [ ] Bottle
 - [ ] Web2py
 - [ ] Pyramid
-- [x] Sinatra
 - [ ] Padrino
 - [ ] Hanami
 - [ ] Nyny
@@ -26,7 +29,6 @@ We already have a couple of guide written. If one framework is missing please ad
 - [ ] Scalatra
 - [ ] Play
 - [ ] Gyokuro
-- [ ] Vertx
 - [ ] Grails
 - [ ] Gaelyk
 - [ ] Koajs
@@ -34,7 +36,6 @@ We already have a couple of guide written. If one framework is missing please ad
 - [ ] Flatiron
 - [ ] Nodal
 - [ ] Derbyjs
-- [ ] Meteor
 - [ ] Mean
 - [ ] Revel
 - [ ] Abc
