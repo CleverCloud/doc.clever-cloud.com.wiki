@@ -12,7 +12,7 @@ We already have a couple of guide written. If one framework is missing please ad
 - [x] Jhipster
 - [X] Meteor
 - [ ] Dropwizard (WIP Laurent)
-- [ ] Symfony (PR [here](https://github.com/CleverCloud/doc.clever-cloud.com/pull/291)
+- [ ] Symfony (PR [here](https://github.com/CleverCloud/doc.clever-cloud.com/pull/291))
 - [ ] Yii
 - [ ] Akeneo
 - [ ] Spring
