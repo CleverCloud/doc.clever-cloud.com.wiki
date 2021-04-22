@@ -47,5 +47,6 @@ We already have a couple of guide written. If one framework is missing please ad
 - [ ] Yesod
 - [ ] Snap
 - [ ] Scotty
+- [ ] [Vapor](https://vapor.codes)
 
 To contribute your how to, please send us a Pull Request based on howto like this one: https://github.com/CleverCloud/doc.clever-cloud.com/blob/master/runtimes/php/tutorial-wordpress.md
